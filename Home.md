@@ -12,3 +12,5 @@ Here's a visual representation of the sliding algorithm with a spreadsheet:
 * `inSize`: total height of the entering element
 * `scrollPos`: the scroll position of the `A` in the window
 * `calc scrollBy`: the calculation of how much to scroll by
+
+The algorithm is horizontal/vertical agnostic.
