@@ -14,3 +14,7 @@ Here's a visual representation of the sliding algorithm with a spreadsheet:
 * `calc scrollBy`: the calculation of how much to scroll by
 
 The algorithm is horizontal/vertical agnostic.
+
+Right-to-left note:
+
+The algorithm has a preference for ending an animation such that the *start* of the element is visible. The current implementation, when the orientation is horizontal, defines the *start* as the *left*. For right-to-left cultures such as Hebrew/Arabic, start/end would need to be inverted.
